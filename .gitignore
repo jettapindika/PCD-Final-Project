@@ -1,0 +1,27 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Datasets & large binary artifacts
+data/
+models/*.joblib
+models/*.pkl
+*.pt
+*.onnx
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment & IDE
+.env
+.env.*
+.DS_Store
+.idea/
+.vscode/

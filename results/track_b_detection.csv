@@ -1,0 +1,4 @@
+Method,Domain_Dataset,Conf_Thresh,mAP@0.50,mAP@0.25,Precision,Recall,F1,Mean_IoU_TP,CPU_ms_per_img,Train_Time_s,Model_Size_MB
+B1: Pure PCD (Black-Hat + Otsu),"Track B (Pothole_VOC Test, 100 imgs)",0.4,0.0099,0.0311,0.05,0.102,0.0671,0.713,9.1,0.0,0.0
+B2: PCD Proposals + SVM (RBF) (+HNM),"Track B (Pothole_VOC Test, 100 imgs)",0.6,0.1613,0.3992,0.302,0.2392,0.267,0.6617,429.28,68.24,7.744
+B3: Sliding Window + SVM (RBF) (+HNM),"Track B (Pothole_VOC Test, 100 imgs)",0.7,0.1337,0.3623,0.1821,0.2784,0.2202,0.6297,6103.46,68.24,7.744

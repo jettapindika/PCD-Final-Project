@@ -1,0 +1,6 @@
+Track,Method,Dataset,Model_Capacity,Hardware,Train_Time,Infer_Latency,Key_Metric,Reproducibility
+Track A (Image Screening),SVM (RBF),taroii/pothole-detection (437 clean imgs),407.3 KB (448 PCD features),CPU only,1.227 s,15.66 ms/img,"F1=0.8358, Precision=0.9333, PR-AUC=0.9102",100% Public + Seeded
+Track B Stage-2 (Patch Verification),HistGradientBoosting,"Pothole_VOC Test Patches (1,603 patches)",365 patch PCD features,CPU only,1.573 s,—,"F1=0.8566, ROC-AUC=0.9712",100% Public + Seeded
+Track B (Localization B1),B1: Pure PCD (Black-Hat + Otsu),"Pothole_VOC Test (100 imgs, 255 boxes)",0 parameters (pure morphology + Otsu),CPU only,0 s (training-free),9.1 ms/img,"mAP@50=0.0099, mAP@25=0.0311",100% Public + Deterministic
+Track B (Localization B2),B2: PCD Proposals + SVM (RBF) (+HNM),"Pothole_VOC Test (100 imgs, 255 boxes)",7.744 MB (365 patch PCD features),CPU only,68.24 s,429.28 ms/img,"mAP@50=0.1613, mAP@25=0.3992, F1=0.2670",100% Public + Seeded
+Track B (Localization B3),B3: Sliding Window + SVM (RBF) (+HNM),"Pothole_VOC Test (100 imgs, 255 boxes)",7.744 MB (365 patch PCD features),CPU only,68.24 s,6103.46 ms/img,"mAP@50=0.1337, mAP@25=0.3623, F1=0.2202",100% Public + Seeded

@@ -1,0 +1,13 @@
+Classifier,Configuration,Feature_Dims,Enhanced,Val_F1,Test_Acc,Test_Precision,Test_Recall,Test_F1,Test_ROC_AUC
+SVM (RBF),Color only,42,True,0.7945,0.7121,0.7812,0.6757,0.7246,0.7763
+SVM (RBF),Texture (LBP+GLCM) only,60,True,0.8308,0.803,0.9,0.7297,0.806,0.8295
+SVM (RBF),HOG only,324,True,0.8182,0.8333,0.9643,0.7297,0.8308,0.8276
+SVM (RBF),Edge+BlackHat+FFT only,22,True,0.7463,0.697,0.7429,0.7027,0.7222,0.7642
+SVM (RBF),Full Fusion (Raw / No Enhancement),448,False,0.8615,0.8333,0.9333,0.7568,0.8358,0.8332
+SVM (RBF),Full Fusion + PCD Enhancement (CLAHE+Bilateral),448,True,0.8615,0.8333,0.9333,0.7568,0.8358,0.8341
+Random Forest,Color only,42,True,0.7887,0.7727,0.8667,0.7027,0.7761,0.8481
+Random Forest,Texture (LBP+GLCM) only,60,True,0.7761,0.7424,0.7941,0.7297,0.7606,0.8089
+Random Forest,HOG only,324,True,0.8358,0.7879,0.871,0.7297,0.7941,0.8369
+Random Forest,Edge+BlackHat+FFT only,22,True,0.7647,0.7576,0.8387,0.7027,0.7647,0.8304
+Random Forest,Full Fusion (Raw / No Enhancement),448,False,0.8235,0.7879,0.8485,0.7568,0.8,0.8402
+Random Forest,Full Fusion + PCD Enhancement (CLAHE+Bilateral),448,True,0.8235,0.7879,0.871,0.7297,0.7941,0.8346

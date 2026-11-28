@@ -1,0 +1,79 @@
+{
+  "seed": 42,
+  "track_a": {
+    "source": "huggingface:taroii/pothole-detection",
+    "raw_images": 437,
+    "unreadable": 0,
+    "exact_duplicates_removed": 0,
+    "cross_split_leakage_hashes": 0,
+    "conflicting_label_hashes_dropped": 0,
+    "clean_images": 437,
+    "pothole_total": 246,
+    "normal_total": 191,
+    "splits": {
+      "train": {
+        "total": 305,
+        "pothole": 172,
+        "normal": 133
+      },
+      "val": {
+        "total": 66,
+        "pothole": 37,
+        "normal": 29
+      },
+      "test": {
+        "total": 66,
+        "pothole": 37,
+        "normal": 29
+      }
+    },
+    "manifest": "data/track_a/manifest.csv"
+  },
+  "track_b": {
+    "source": "github:bmohanprakash/Pothole_Detection_Dataset",
+    "xml_files": 665,
+    "skipped_no_image": 0,
+    "skipped_no_valid_box": 0,
+    "dropped_degenerate_boxes": 34,
+    "exact_duplicates_removed": 0,
+    "clean_images": 665,
+    "total_boxes": 1706,
+    "mean_boxes_per_image": 2.57,
+    "gt_ymin_ratio_quantiles": {
+      "min": 0.0014,
+      "p05": 0.0767,
+      "p50": 0.4091,
+      "max": 0.9533
+    },
+    "gt_area_ratio_quantiles": {
+      "p05": 0.0023,
+      "p50": 0.0224,
+      "p95": 0.3245
+    },
+    "gt_aspect_ratio_quantiles": {
+      "p05": 0.94,
+      "p50": 2.047,
+      "p95": 4.986
+    },
+    "stratum_counts": {
+      "1": 285,
+      "2-3": 248,
+      "4+": 132
+    },
+    "splits": {
+      "train": {
+        "images": 465,
+        "boxes": 1191
+      },
+      "val": {
+        "images": 100,
+        "boxes": 260
+      },
+      "test": {
+        "images": 100,
+        "boxes": 255
+      }
+    },
+    "manifest": "data/track_b/manifest.json"
+  }
+}

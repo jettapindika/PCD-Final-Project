@@ -1,0 +1,8 @@
+{
+  "val_images": 100,
+  "total_gt_boxes": 260,
+  "recall_iou_025": 0.8115,
+  "recall_iou_050": 0.4462,
+  "avg_proposals_per_img": 135.0,
+  "avg_proposal_ms_per_img": 34.07
+}

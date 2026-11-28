@@ -1,0 +1,19 @@
+Track,Model,Pipeline,Condition,Metric_Name,Primary_Score,Secondary_Score,Accuracy
+Track A (Classification),SVM (RBF),Raw (No Enhancement),clean,F1 / ROC-AUC,0.8358,0.8332,0.8333
+Track A (Classification),SVM (RBF),PCD Enhanced (CLAHE + Bilateral),clean,F1 / ROC-AUC,0.8358,0.8341,0.8333
+Track A (Classification),SVM (RBF),Raw (No Enhancement),blur,F1 / ROC-AUC,0.0,0.8583,0.4394
+Track A (Classification),SVM (RBF),PCD Enhanced (CLAHE + Bilateral),blur,F1 / ROC-AUC,0.5769,0.8397,0.6667
+Track A (Classification),SVM (RBF),Raw (No Enhancement),low_light,F1 / ROC-AUC,0.7536,0.8201,0.7424
+Track A (Classification),SVM (RBF),PCD Enhanced (CLAHE + Bilateral),low_light,F1 / ROC-AUC,0.7778,0.8276,0.7576
+Track A (Classification),SVM (RBF),Raw (No Enhancement),weather,F1 / ROC-AUC,0.8116,0.8313,0.803
+Track A (Classification),SVM (RBF),PCD Enhanced (CLAHE + Bilateral),weather,F1 / ROC-AUC,0.8358,0.8406,0.8333
+Track A (Classification),SVM (RBF),Raw (No Enhancement),cctv_oblique,F1 / ROC-AUC,0.0,0.822,0.4394
+Track A (Classification),SVM (RBF),PCD Enhanced (CLAHE + Bilateral),cctv_oblique,F1 / ROC-AUC,0.0526,0.8313,0.4545
+Track B (Detection B2),SVM (RBF) + HNM,Raw (No Enhancement),clean,mAP@0.50 / mAP@0.25,0.1248,0.2696,0.2016
+Track B (Detection B2),SVM (RBF) + HNM,PCD Enhanced (CLAHE + Bilateral),clean,mAP@0.50 / mAP@0.25,0.1623,0.3825,0.2678
+Track B (Detection B2),SVM (RBF) + HNM,Raw (No Enhancement),blur,mAP@0.50 / mAP@0.25,0.1932,0.268,0.1095
+Track B (Detection B2),SVM (RBF) + HNM,PCD Enhanced (CLAHE + Bilateral),blur,mAP@0.50 / mAP@0.25,0.1782,0.3004,0.2215
+Track B (Detection B2),SVM (RBF) + HNM,Raw (No Enhancement),low_light,mAP@0.50 / mAP@0.25,0.0441,0.1693,0.0596
+Track B (Detection B2),SVM (RBF) + HNM,PCD Enhanced (CLAHE + Bilateral),low_light,mAP@0.50 / mAP@0.25,0.1039,0.2806,0.1886
+Track B (Detection B2),SVM (RBF) + HNM,Raw (No Enhancement),cctv_oblique,mAP@0.50 / mAP@0.25,0.0738,0.1822,0.1234
+Track B (Detection B2),SVM (RBF) + HNM,PCD Enhanced (CLAHE + Bilateral),cctv_oblique,mAP@0.50 / mAP@0.25,0.1024,0.2881,0.198
